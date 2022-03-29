@@ -41,3 +41,33 @@
   - While on any page of the site:
     - I can log out of my account and be redirected to the home page displaying recently reviewed albums.
         - So that I can easily log out to keep my information secure.
+
+## IceCream Reviews
+
+### Create IceCream Reviews
+
+- As a logged in, I want to be able to post IceCream reviews.
+  - When I'm on the /ice-cream/:Id (**maybe /:vendor/:ice-cream) page:
+    - I can write and submit a new review.
+      - So that I can share my thoughts with others.
+
+### Viewing IceCream Reviews
+
+- As a logged in or logged out user, I want to be able to view the most recent reviews of a particular IceCream.
+  - When I'm on the /ice-cream/:Id (**maybe /:vendor/:ice-cream) page:
+    - I can view the five most recently posted album reviews
+      - So that I can read and interact with the thoughts of my peers.
+
+### Updating IceCream Reviews
+
+- As a logged in user, I want to be able to edit a review I've created.
+  - When I'm on the /ice-cream/:Id (**maybe /:vendor/:ice-cream) page:
+    - I can click "Edit" to make a permanent change to my IceCream review that I posted.
+      - So that I can fix any errors I made in my review.
+
+### Delete IceCream Reviews
+
+- As a logged in user, I want to be able to delete a review I've created.
+  - When I'm on the /ice-cream/:Id (**maybe /:vendor/:ice-cream) page:
+    - I can click "DELETE" to get rid of my IceCream review that I posted.
+      - So that I can destroy my IceCream review I posted.
