@@ -23,7 +23,7 @@ Scooped is a clone of the "Untappd" website where users can share their reviews 
 * Non-logged users can click on others profile to view others custom feed.
 * Logged in users can:
   * Create their own review feed.
-  * View their own review feed.
+  * View their own and other users review feed.
   * Edit their own review feed.
   * Delete their own review feed.
 
