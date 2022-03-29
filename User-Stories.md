@@ -71,7 +71,7 @@
 * Upon invalid submission the user page will re-render with error messages.
 * An invalid submission is defined as a missing field value. 
 
-## Delete (BONUS)
+### Delete (BONUS)
 * As a logged in user, I can delete any of my reviews /:ice-creamId page.
 ### Acceptance Criteria:
 * There will be a review button on the top where the user can view all their reviews.
