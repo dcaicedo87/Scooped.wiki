@@ -20,6 +20,12 @@ The Scoop is a clone of the "Untappd" website where users can share their review
 
 
 ### 3. Review Feed
+* Non-logged users can click on others profile to view others custom feed.
+* Logged in users can:
+  * Create their own review feed.
+  * View their own review feed.
+  * Edit their own review feed.
+  * Delete their own review feed.
 
 ### 4. Profile
 * Users can create their profile.
