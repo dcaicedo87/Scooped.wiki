@@ -44,33 +44,39 @@
 
 ## IceCream Reviews
 
-### Create IceCream Reviews
+## Create
+* As a logged in user, I can submit IceCream reviews to be added to the website.
+### Acceptance Criteria:
+* There will be a submissions button on the each IceCream.
+* The IceCream page will feature the option to add a review.
+* If the user is not logged in, they will be redirected to the login/sign-up page.
+* The submit form should indicate what information is necessary.
+* Upon successful submission the user will be redirected to the IceCream page.
+* The user will see their review update on the IceCream page. 
+* Upon invalid submission the review form will re-render with error messages
 
-- As a logged in, I want to be able to post IceCream reviews.
-  - When I'm on the /ice-cream/:Id (**maybe /:vendor/:ice-cream) page:
-    - I can write and submit a new review.
-      - So that I can share my thoughts with others.
+### Read
+* As a user, I can view the most recent reviews of a particular IceCream.
+### Acceptance Criteria:
+* There should be a nav link to the /ice-creamId (**maybe /:vendor/:ice-cream) page.
+* IceCream reviews should be displayed separately and link to pages that display their description and review data.
 
-### Viewing IceCream Reviews
 
-- As a logged in or logged out user, I want to be able to view the most recent reviews of a particular IceCream.
-  - When I'm on the /ice-cream/:Id (**maybe /:vendor/:ice-cream) page:
-    - I can view the five most recently posted album reviews
-      - So that I can read and interact with the thoughts of my peers.
+### Update
+* As a logged in user, I want to be able to edit a review I've created.
+### Acceptance Criteria:
+* There will be an update submission button on your submissions page allowing logged in users to update previous IceCream review submissions.
+* The edit form should indicate what information is necessary.
+* Upon successful submission of the users edit they will be redirected to the /profile page.
+* Upon invalid submission the user page will re-render with error messages.
+* An invalid submission is defined as a missing field value. 
 
-### Updating IceCream Reviews
-
-- As a logged in user, I want to be able to edit a review I've created.
-  - When I'm on the /ice-cream/:Id (**maybe /:vendor/:ice-cream) page:
-    - I can click "Edit" to make a permanent change to my IceCream review that I posted.
-      - So that I can fix any errors I made in my review.
-
-### Delete IceCream Reviews
-
-- As a logged in user, I want to be able to delete a review I've created.
-  - When I'm on the /ice-cream/:Id (**maybe /:vendor/:ice-cream) page:
-    - I can click "DELETE" to get rid of my IceCream review that I posted.
-      - So that I can destroy my IceCream review I posted.
+## Delete (BONUS)
+* As a logged in user, I can delete any of my reviews /:ice-creamId page.
+### Acceptance Criteria:
+* There will be a review button on the top where the user can view all their reviews.
+* The profile page has a delete button on any created reviews.
+* Upon successful deletion the review will no longer be in the profile page.
 
 
 # Games 
