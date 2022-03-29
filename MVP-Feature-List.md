@@ -1,7 +1,7 @@
-Feature List
+# Feature List
 The Scoop is a clone of the "Untappd" website where users can share their reviews of various types of ice cream. Users are able to add new ice cream creations with their reviews as well as comment their experiences with other types of ice cream.
 
-1. Ice Creams
+### 1. Ice Creams
 * Non-logged users can only view ice cream products with their associated reviews.
 * Logged in users can:
   * Create ice cream.
@@ -9,7 +9,7 @@ The Scoop is a clone of the "Untappd" website where users can share their review
   * Edit their ice cream.
   * Delete their ice cream.
 
-2. Reviews
+### 2. Reviews
 * Non-logged users can only view ice cream reviews.
 * Logged in users can:
   * Create a new review
@@ -18,9 +18,9 @@ The Scoop is a clone of the "Untappd" website where users can share their review
   * Delete their own reviews
 
 
-3. Review Feed
+### 3. Review Feed
 
-4. Profile
+### 4. Profile
 * Users can create their profile.
 * Logged in users can:
   * View their own profile.
