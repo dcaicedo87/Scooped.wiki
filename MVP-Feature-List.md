@@ -5,6 +5,7 @@ The Scoop is a clone of the "Untappd" website where users can share their review
 * Non-logged users can only view ice cream products.
 * Logged in users can:
   * Create ice cream.
+    * The location of the vendor is added.
   * View other ice creams.
   * Edit their ice cream.
   * Delete their ice cream.
