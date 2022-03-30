@@ -121,6 +121,7 @@
 **Acceptance Criteria:**
 
 - Logged in user should be able to see the user's icon(button) in nav bar, so that they can go to their own profile page (`/users/:userId`) from anywhere when clicked.
+
 - There should be a profile header that displays the user's:
   - username
   - first & last name
@@ -129,6 +130,7 @@
   - profile pic
   - badges (bonus)
   - friends (bonus)
+
 - There should be the most recent reviews in the body of the page.
 
 ## Update
