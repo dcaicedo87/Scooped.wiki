@@ -137,7 +137,7 @@
 
 **Acceptance Criteria:**
 
-- Only the logged in user can see an edit button on their own profile page and it will take them to `/users/:userId/setting` when clicked.
+- Only the logged in user can see an edit button on their own profile page and it will take them to `/users/:userId/settings` when clicked.
 - Upon being redirected to the account setting page they can update their:
   - username
   - first & last name
