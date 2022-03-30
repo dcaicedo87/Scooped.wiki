@@ -45,30 +45,30 @@
 - The submissions page has a delete button on each created submission.
 - Upon successful deletion the ice cream creation will no longer be in the submissions page.
 
-# IceCream Reviews
+# Ice Cream Reviews
 
 ## Create
 
-- As a logged in user, I can submit IceCream reviews to be added to the website.
+- As a logged in user, I can submit ice cream reviews to be added to the website.
 
 **Acceptance Criteria:**
 
-- There will be a submissions button on the each IceCream.
-- The IceCream page will feature the option to add a review.
+- There will be a submissions button on the each ice cream.
+- The ice cream page will feature the option to add a review.
 - If the user is not logged in, they will be redirected to the login/sign-up page.
 - The submit form should indicate what information is necessary.
-- Upon successful submission the user will be redirected to the IceCream page.
-- The user will see their review update on the IceCream page.
+- Upon successful submission the user will be redirected to the ice cream page.
+- The user will see their review update on the ice cream page.
 - Upon invalid submission the review form will re-render with error messages
 
 ## Read
 
-- As a user, I can view the most recent reviews of a particular IceCream.
+- As a user, I can view the most recent reviews of a particular ice cream.
 
 **Acceptance Criteria:**
 
 - There should be a nav link to the /ice-creamId (\*\*maybe /:vendor/:ice-cream) page.
-- IceCream reviews should be displayed separately and link to pages that display their description and review data.
+- Ice cream reviews should be displayed separately and link to pages that display their description and review data.
 
 ## Update
 
@@ -76,7 +76,7 @@
 
 **Acceptance Criteria:**
 
-- There will be an update submission button on your submissions page allowing logged in users to update previous IceCream review submissions.
+- There will be an update submission button on your submissions page allowing logged in users to update previous ice cream review submissions.
 - The edit form should indicate what information is necessary.
 - Upon successful submission of the users edit they will be redirected to the /profile page.
 - Upon invalid submission the user page will re-render with error messages.
