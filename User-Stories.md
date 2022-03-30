@@ -159,3 +159,38 @@
 - Once the 'Confirm' button is clicked, the account status should change to inactive and the user should be logged out and redirected to the home page(`/`) as an anonymous user.
 - The deactivated user's profile and reviews won't be found in the app.
 - If the inactivated user try to log back in, a message will pop up to confirm re-activation of the account.
+
+# Friendships
+
+## Read
+
+- As a user, I can see all my friends (and other user's friends?).
+
+**Acceptance Criteria:**
+
+- This will be accessed through the profile page.
+- Friends should be displayed separately and link to pages that display their profiles.
+
+## Create
+
+- As a logged in user, I can send other users friend requests.
+
+**Acceptance Criteria:**
+
+- There will be an "add friend" button on the profile page of other users.
+- The requested user must accept the friendship request.
+- Upon acceptance of the request, the two users will become friends.
+- Upon rejection of the request, the user who issued the request will be notified(?).
+
+
+## Delete
+
+- As a logged in user, I can delete any of my friends via a "remove friend" button on friend's profile pages.
+
+**Acceptance Criteria:**
+
+- There will be a "remove friend" button on the top where the user can remove a friend.
+- The user's friends profile pages have a "remove friend" button at the top.
+- Upon successful deletion the two users will no longer be friends.
+
+
