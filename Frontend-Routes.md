@@ -3,6 +3,12 @@
 - This page displays all the currently available ice creams
 - All users can see and click on login/signup button from this page
 
+**Navbar(header)**
+- A user can see the navigation bar to navigate from any pages
+- FOR ALL USERS: The navbar displays the logo with a link to homepage(`/`), and nav link to review feed page(/review-feed)
+- FOR LOGGED-IN USERS: The navbar displays the logged-in user's pfp with a dropdown that has a link of the user's profile page and a logout button
+- FOR ANNONYMOUS USERS: The navbar displays login & signup buttons 
+
 ## Signup Page
 `/signup`
 - An unregistered user can create an account 
@@ -20,10 +26,8 @@
 - A logged-in user can see their/other user's account information (in profile header) and their review list (in profile body)
 - The edit button (to edit their account info) will be displayed if the user is on their own profile page
 
-**Navbar(header)**
-- A user can see the navigation bar and sidebar to navigate from any pages
-- The navbar has the logged-in user's pfp with a dropdown that has a link of the user's profile page and a logout button
+
 
 ## Account Setting Page
 `/users/:userId/settings`
-- 
+- WIP
