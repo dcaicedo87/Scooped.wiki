@@ -92,6 +92,21 @@
 - The profile page has a delete button on any created reviews.
 - Upon successful deletion the review will no longer be in the profile page.
 
+# Top Rated (Review Feed) Page
+
+### Read
+
+- As a user, I can view the list of the top rated ice creams.
+
+**Acceptance Criteria:**
+
+- There should be a nav link to the `/top_rated` page.
+- The page should display the list of top rated ice creams (sorted by `sum_of_rating /num_of_rating`)
+- Each item in the list should have the following:
+  - picture of ice cream
+  - name of the ice cream with a link to the page that display its description and review data.
+  - flavor
+
 # Profile Page
 
 ## Create
