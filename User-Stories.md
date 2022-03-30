@@ -162,7 +162,7 @@
 - The deactivated user's profile and reviews won't be found in the app.
 - If the inactivated user try to log back in, a message will pop up to confirm re-activation of the account.
 
-# Friendships
+# Friendships (BONUS)
 
 ## Read
 
