@@ -68,3 +68,52 @@
 * There will be a review button on the top where the user can view all their reviews.
 * The profile page has a delete button on any created reviews.
 * Upon successful deletion the review will no longer be in the profile page.
+
+
+# Profile Page
+
+## Read
+
+- As a logged in user, I would like to be able to read my/other users' profile information so that I can see all the information regarding my/their account.
+
+### Acceptance Criteria:
+
+- Logged in user should be able to see the user's icon(button) in nav bar, so that they can go to their own profile page (`/users/:userId`) from anywhere when clicked.
+- There should be a profile header that displays the user's:
+  - username
+  - first & last name
+  - location
+  - total review
+  - profile pic
+  - badges (bonus)
+  - friends (bonus)
+- There should be the most recent reviews in the body of the page.
+
+## Update
+
+- As a logged in user, I would like to edit my profile page/settings so that I can keep my account up to date
+
+### Acceptance Criteria:
+
+- Only the logged in user can see an edit button on their own profile page and it will take them to `/users/:userId/setting` when clicked.
+- Upon being redirected to the account setting page they can update their:
+  - username
+  - first & last name
+  - location
+  - profile pic
+  - email
+- There should be an update button to save the change, and a cancel button to discard the change.
+- Upon successful submission of the users edit they will be redirected to the `/profile` page.
+- Upon invalid submission the user page will re-render with error messages.
+- An invalid submission is defined as a missing field value.
+
+## Delete
+
+- As a logged in user, I would like to be able to change my account status to inactive so that I can take a break from Scooped.
+
+### ACCEPTANCE CRITERIA:
+
+- There should be a button to deactivate their own account in the account setting page, will pop up a message to confirm deactivation of the account
+- Once the 'Confirm' button is clicked, the account status should change to inactive and the user should be logged out and redirected to the home page(`/`) as an anonymous user.
+- The deactivated user's profile and reviews won't be found in the app.
+- If the inactivated user try to log back in, a message will pop up to confirm re-activation of the account.
