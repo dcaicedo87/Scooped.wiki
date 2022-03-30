@@ -72,6 +72,26 @@
 
 # Profile Page
 
+### Create
+
+- As an unregistered and unauthorized user, I want to be able to sign up for the website via a sign-up form.
+
+### Acceptance Criteria:
+
+- There should be a sign up button in landing page, so that an unregistered user can start creating their own account.
+- In the `/signup` page, there should be:
+
+  - username field
+  - first & last name field
+  - location field
+  - profile pic field
+  - email field
+
+- There should be a submit button to save the information
+- Upon successful submission of the users edit, they will be redirected to the main page(`/`).
+- Upon invalid submission the user page will re-render with error messages.
+- An invalid submission is defined as a missing field value.
+
 ## Read
 
 - As a logged in user, I would like to be able to read my/other users' profile information so that I can see all the information regarding my/their account.
