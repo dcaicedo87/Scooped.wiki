@@ -17,7 +17,7 @@
 
 ---
 
-## User's Home Page
+## Profile Page
 `/users/:userId`
 
 - A user can see their/other user's account information (in profile header) and their review list (in profile body)
