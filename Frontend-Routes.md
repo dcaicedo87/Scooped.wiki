@@ -14,15 +14,16 @@
 - A registered user can log in to their account
 - An unregistered user can click on 'signup' link to go to signup page
 
-
----
-
 ## Profile Page
 `/users/:userId`
 
-- A user can see their/other user's account information (in profile header) and their review list (in profile body)
-- The edit button (to edit their account info) will be displayed if the user go to their own profile page
+- A logged-in user can see their/other user's account information (in profile header) and their review list (in profile body)
+- The edit button (to edit their account info) will be displayed if the user is on their own profile page
 
 **Navbar(header)**
 - A user can see the navigation bar and sidebar to navigate from any pages
 - The navbar has the logged-in user's pfp with a dropdown that has a link of the user's profile page and a logout button
+
+## Account Setting Page
+`/users/:userId/settings`
+- 
