@@ -33,3 +33,12 @@ Scooped is a clone of the "Untappd" website where users can share their reviews 
   * View their own profile.
   * Edit their profile information
   * Delete their profile.
+
+### 5. Friendship (BONUS)
+* Users can view others friendships.
+* Logged in users can:
+  * Create their own friendship list.
+  * View their friendship list and others as well.
+  * Edit their existing friendship list.
+  * Delete their friendship with another user.
+
