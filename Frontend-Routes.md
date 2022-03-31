@@ -33,7 +33,10 @@
 
 ## Account Setting Page
 `/users/:userId/settings`
-- WIP
+- A logged-in user can edit their account information in this page
+- If the user clicked on the save button, it will update the data and redirect to their profile page (`/users/:userId`)
+- If the user clicked on the "Deactivate" button, a message to confirm the deactivation will pop up(using "alert")
+  - if the user clicked on the "confirm" button, it will deactivate their account, log them out, and redirect to the landing page(`/`)
 
 
 ## IceCream Page
