@@ -4,10 +4,9 @@
 ## IceCream Reviews
 
  - A user could see the reviews on the iceCream page
-  - `GET /iceCreams/:iceCreamId`
-  - `POST /iceCreams/:iceCreamId`
-  - `PUT /iceCreams/:reviewId`
-  - `DELETE /iceCreams/:reviewId`
+  - `POST /reviews/:iceCreamId`
+  - `PUT /reviews/:reviewId`
+  - `DELETE /reviews/:reviewId`
 
 ## Review Feed (Profile page)
 
