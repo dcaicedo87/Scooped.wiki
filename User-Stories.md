@@ -209,5 +209,5 @@
 - There will be a "remove friend" button on the top where the user can remove a friend.
 - The user's friends profile pages have a "remove friend" button at the top.
 - Upon successful deletion the two users will no longer be friends.
-
+- Inactive user's profile & reviews shouldn't be available (filter it with a middleware function that checks user's "isActive" status)
 
