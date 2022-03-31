@@ -11,3 +11,10 @@ Scooped is a clone of Untappd where users can view a wide variety of ice creams,
 [User Stories](https://github.com/dcaicedo87/Scooped/wiki/User-Stories)
 
 [Frontend Routes](https://github.com/dcaicedo87/Scooped/wiki/Frontend-Routes)
+
+[API Routes](https://github.com/dcaicedo87/Scooped/wiki/API-Routes)
+
+[Database Schema](https://github.com/dcaicedo87/Scooped/wiki/Database-Schema)
+
+[Redux State Shape](https://github.com/dcaicedo87/Scooped/wiki/Redux-State-Shape)
+
