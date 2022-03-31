@@ -11,7 +11,7 @@
 
 ## Review Feed (Profile page)
 
- - A user can see the review feed on another user's profile
+ - A user can see the review feed on another user's profile, as well as his profile info.
   - `GET /users/:userId`
  - A user can add, edit and remove reviews from their review feed.
   - `POST /users/:userId`
@@ -29,6 +29,8 @@
 
 ## Edit ProfilePage
  - A user can add/remove/edit information from his profile page.
-  - 
+  - `PUT /users/:userId/settings`
+  - `DELETE /users/:userId/settings`
+  
 
 
