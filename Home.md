@@ -18,3 +18,4 @@ Scooped is a clone of Untappd where users can view a wide variety of ice creams,
 
 [Redux State Shape](https://github.com/dcaicedo87/Scooped/wiki/Redux-State-Shape)
 
+[Wire Frame](https://github.com/dcaicedo87/Scooped/wiki/Wire-Frame)
