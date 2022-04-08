@@ -2,7 +2,6 @@
 Scooped is a clone of the "Untappd" website where users can share their reviews of various types of ice cream. Users are able to add new ice cream creations with their reviews as well as comment their experiences with other types of ice cream.
 
 ### 1. IceCreams
-* Non-logged users can only view IceCream products.
 * Logged in users can:
   * Create IceCream.
   * View other IceCreams.
@@ -10,7 +9,6 @@ Scooped is a clone of the "Untappd" website where users can share their reviews 
   * Delete their IceCream.
 
 ### 2. Reviews
-* Non-logged users can only view IceCream reviews.
 * Logged in users can:
   * Create a new review
   * View other reviews
@@ -19,7 +17,6 @@ Scooped is a clone of the "Untappd" website where users can share their reviews 
 
 
 ### 3. Review Feed
-* Non-logged users can click on others profile to view others custom feed.
 * Logged in users can:
   * View their own and other users review feed.
 
@@ -35,7 +32,6 @@ Scooped is a clone of the "Untappd" website where users can share their reviews 
   * View individual shop details.
 
 ### 6. Friendship (BONUS - Work in Progress)
-* Users can view others friendships.
 * Logged in users can:
   * Create their own friendship list.
   * View their friendship list and others as well.
