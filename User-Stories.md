@@ -168,6 +168,17 @@
 - The deactivated user's profile and reviews won't be found in the app.
 - If the inactivated user try to log back in, a message will pop up to confirm re-activation of the account.
 
+# Shops
+
+## Read
+
+- As a user, I can navigate to a page that displays all the currently available ice creams on the website so I can keep up with recent trends.
+
+**Acceptance Criteria:**
+
+- This will be the main page of the website.
+- Ice Creams should be displayed separately and link to pages that display their description and review data.
+
 # Friendships (BONUS) (WORK IN PROGRESS)
 
 ## Read
