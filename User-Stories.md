@@ -172,12 +172,13 @@
 
 ## Read
 
-- As a user, I can navigate to a page that displays all the currently available ice creams on the website so I can keep up with recent trends.
+- As a logged user, I can navigate to a page that displays all the currently available ice creams shops on the website.
 
 **Acceptance Criteria:**
 
-- This will be the main page of the website.
-- Ice Creams should be displayed separately and link to pages that display their description and review data.
+- In the HomePage there will be a Shops button on the upper left corner of the screen that links to a page displaying a collection of shops.
+- Users can access a particular shop by clicking on the Shop card container of their choice.
+- Individual Shop page will display the direction of the shop's location as well as all the ice creams associated to that shop.
 
 # Friendships (BONUS) (WORK IN PROGRESS)
 
