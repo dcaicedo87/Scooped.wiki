@@ -91,7 +91,7 @@
 - The profile page also displays all owned reviews with an associated Delete button.
 - Upon successful deletion the review will no longer be in the profile page.
 
-# My Reviews page (Review Feed)
+# My Reviews Feed (Review Feed)
 
 ### Read
 
@@ -99,7 +99,8 @@
 
 **Acceptance Criteria:**
 
-- The page will display a collection of all the reviews that the user has posted.
+- users can access the My Reviews Feed when they click on the My Profile button in the navigation bar.
+- The page will display a collection of all the reviews that the user has posted below the user profile information.
 - Each item in the list should have the following:
   - picture of IceCream with a link to the page that displays its description and review information.
   - name of the IceCream.
