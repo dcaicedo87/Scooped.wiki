@@ -131,7 +131,7 @@
 
 ## Read
 
-- As a logged in user, I would like to be able to read my/other users' profile information so that I can see all the information regarding my/their account.
+- As a logged in user, I would like to be able to read my/others users' profile information so that I can see all the information regarding my/their account.
 
 **Acceptance Criteria:**
 
