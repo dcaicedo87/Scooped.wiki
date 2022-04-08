@@ -1,4 +1,4 @@
-# Ice Creams
+# IceCreams
 
 ## Read
 
@@ -15,35 +15,35 @@
 
 **Acceptance Criteria:**
 
-- There will be a submissions button on the navigation bar only available to logged in users named "Add New Ice Cream".
-- The submissions page will feature a form where the user can fill out the ice cream and vendor information.
+- There will be a submissions button on the top of the page below the navigation bar named "Add New Ice Cream".
+- The submissions page will feature a form where the user can fill out the ice cream.
 - The submit form should indicate what information is necessary.
-- Upon successful submission the user will be redirected to the /submissions page.
-- The user will see their submission update on the submissions page.
+- Upon successful submission the user will be redirected to the "/" (HomePage) page.
+- The user will see their submission update on the HomePage.
 - Upon invalid submission the submission form will re-render with error messages
-- An invalid submission is defined as a missing ice cream or vendor value.
+- An invalid submission is defined as not having the required number of characters for each input field.
 
 ## Update
 
-- As a logged in user, I can update any of my ice cream submission forms via the /submissions page.
+- As a logged in user, I can update any of my ice cream submission forms via the HomePage.
 
 **Acceptance Criteria:**
 
-- There will be an update submission button on your submissions page allowing logged in users to update previous ice cream submissions.
+- The IceCream submissions will have an Edit button only available to the author.
 - The edit form should indicate what information is necessary.
-- Upon successful submission of the users edit they will be redirected to the /submissions page.
+- Upon successful submission of the users edit they will be redirected to the HomePage.
 - Upon invalid submission the user page will re-render with error messages.
-- An invalid submission is defined as missing an ice cream and/or vendor value.
+- An invalid submission is defined as not having the required number of characters for each input field.
 
 ## Delete
 
-- As a logged in user, I can delete any of my ice cream submission forms via the /submissions page.
+- As a logged in user, I can delete any of my ice cream submission forms via the HomePage.
 
 **Acceptance Criteria:**
 
-- There will be a submission button on the top where the user can view all their submissions.
-- The submissions page has a delete button on each created submission.
-- Upon successful deletion the ice cream creation will no longer be in the submissions page.
+- Users can view their submissions on the HomePage.
+- The IceCream submissions will have a Delete button only available to the author.
+- Upon successful deletion the ice cream creation will no longer be in the HomePage.
 
 # Ice Cream Reviews
 
@@ -53,22 +53,21 @@
 
 **Acceptance Criteria:**
 
-- There will be a submissions button on the each ice cream.
-- The ice cream page will feature the option to add a review.
-- If the user is not logged in, they will be redirected to the login/sign-up page.
+- The IceCream page will feature the option to add a review.
+- There will be an Add Review button on each individual IceCream page.
 - The submit form should indicate what information is necessary.
-- Upon successful submission the user will be redirected to the ice cream page.
+- Upon successful submission the user will be redirected to the IceCream page.
 - The user will see their review update on the ice cream page.
-- Upon invalid submission the review form will re-render with error messages
+- Upon invalid submission the review form will re-render with error messages.
 
 ## Read
 
-- As a user, I can view the most recent reviews of a particular ice cream.
+- As a logged user, I can view the most recent reviews of a particular IceCream.
 
 **Acceptance Criteria:**
 
-- There should be a nav link to the /ice-creamId (\*\*maybe /:vendor/:ice-cream) page.
-- Ice cream reviews should be displayed separately and link to pages that display their description and review data.
+- I can access the reviews of a single IceCream in the individual IceCream page
+- IceCream reviews will be displayed at the bottom of the description for the IceCream.
 
 ## Update
 
@@ -131,7 +130,7 @@
 
 ## Read
 
-- As a logged in user, I would like to be able to read my/others users' profile information so that I can see all the information regarding my/their account.
+- As a logged in user, I would like to be able to read my/other users' profile information so that I can see all the information regarding my/their account.
 
 **Acceptance Criteria:**
 
