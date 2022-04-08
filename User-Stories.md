@@ -75,36 +75,36 @@
 
 **Acceptance Criteria:**
 
-- There will be an update submission button on your submissions page allowing logged in users to update previous ice cream review submissions.
+- There will be an edit button to all the reviews owned by the user.
 - The edit form should indicate what information is necessary.
-- Upon successful submission of the users edit they will be redirected to the /profile page.
+- Upon successful submission of the users edit they will be redirected to the updated review.
 - Upon invalid submission the user page will re-render with error messages.
-- An invalid submission is defined as a missing field value.
+- An invalid submission is defined as a not enough characters in the content field.
 
 ## Delete
 
-- As a logged in user, I can delete any of my reviews /:ice-creamId page.
+- As a logged in user, I can delete any of my reviews.
 
 **Acceptance Criteria:**
 
-- There will be a review button on the top where the user can view all their reviews.
-- The profile page has a delete button on any created reviews.
+- Users can access a particular review associated to an IceCream by accessing the individual IceCream page.
+- The profile page also displays all owned reviews with an associated Delete button.
 - Upon successful deletion the review will no longer be in the profile page.
 
-# Top Rated (Review Feed) Page
+# My Reviews page (Review Feed)
 
 ### Read
 
-- As a user, I can view the list of the top rated ice creams.
+- As a logged user, I can view a list of all my posted reviews to all the different IceCreams.
 
 **Acceptance Criteria:**
 
-- There should be a nav link to the `/top_rated` page.
-- The page should display the list of top rated ice creams (sorted by `sum_of_rating /num_of_rating`)
+- The page will display a collection of all the reviews that the user has posted.
 - Each item in the list should have the following:
-  - picture of ice cream
-  - name of the ice cream with a link to the page that display its description and review data.
-  - flavor
+  - picture of IceCream with a link to the page that displays its description and review information.
+  - name of the IceCream.
+  - description of the IceCream.
+  - Delete button for each owned review.
 
 # Profile Page
 
@@ -114,58 +114,49 @@
 
 **Acceptance Criteria:**
 
-- There should be a sign up button in landing page, so that an unregistered user can start creating their own account.
+- There is a link labeled "Don't have an account? Sign Up Here!" at the bottom /login page that users can access to register for a new account.
 - In the `/signup` page, there should be:
 
   - username field
-  - first & last name field
-  - location field
-  - profile pic field
   - email field
+  - password field
+  - repeat password field
 
-- There should be a submit button to save the information
-- Upon successful submission of the users edit, they will be redirected to the main page(`/`).
+- There is a Sign Up button to save the information
+- Upon successful submission of the users information, they will be redirected to the HomePage ("/").
 - Upon invalid submission the user page will re-render with error messages.
 - An invalid submission is defined as a missing field value.
 
 ## Read
 
-- As a logged in user, I would like to be able to read my/other users' profile information so that I can see all the information regarding my/their account.
+- As a logged in user, I would like to be able to read my user profile information.
 
 **Acceptance Criteria:**
 
-- Logged in user should be able to see the user's icon(button) in nav bar, so that they can go to their own profile page (`/users/:userId`) from anywhere when clicked.
+- Logged in user should be able to access their profile by clicking the My Profile button in the navigation bar.
 
 - There should be a profile header that displays the user's:
   - username
-  - first & last name
-  - location
-  - total review
-  - profile pic
-  - badges (bonus)
-  - friends (bonus)
+  - email
 
-- There should be the most recent reviews in the body of the page.
+- There will be a reviews feed with all the owned reviews of the user.
 
 ## Update
 
-- As a logged in user, I would like to edit my profile page/settings so that I can keep my account up to date
+- As a logged in user, I would like to edit my profile information so that I can keep my account up to date.
 
 **Acceptance Criteria:**
 
-- Only the logged in user can see an edit button on their own profile page and it will take them to `/users/:userId/settings` when clicked.
+- In the Profile Page, below the profile information, an Edit button will exist for users to update their data.
 - Upon being redirected to the account setting page they can update their:
   - username
-  - first & last name
-  - location
-  - profile pic
   - email
-- There should be an update button to save the change, and a cancel button to discard the change.
-- Upon successful submission of the users edit they will be redirected to the `/profile` page.
+- There should be an Accept button to save the change, and a cancel button to discard the change.
+- Upon successful submission of the users edit they will be redirected to the `/profile` page with the updated information.
 - Upon invalid submission the user page will re-render with error messages.
-- An invalid submission is defined as a missing field value.
+- An invalid submission is defined as a missing field value or not enough characters in the required inputs.
 
-## Delete
+## Delete (BONUS) (WORK IN PROGRESS)
 
 - As a logged in user, I would like to be able to change my account status to inactive so that I can take a break from Scooped.
 
@@ -176,7 +167,7 @@
 - The deactivated user's profile and reviews won't be found in the app.
 - If the inactivated user try to log back in, a message will pop up to confirm re-activation of the account.
 
-# Friendships (BONUS)
+# Friendships (BONUS) (WORK IN PROGRESS)
 
 ## Read
 
