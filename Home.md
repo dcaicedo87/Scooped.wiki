@@ -1,6 +1,6 @@
 ## Welcome to the Scooped wiki!
 
-Scooped is a clone of Untappd where users can view a wide variety of ice creams, explore their descriptions and even submit new ice creams to be added to the site. Create an account to be able to leave reviews on ice creams and have your own profile to keep your ice cream submissions in order.
+Scooped is a clone of Untappd where users can view a wide variety of ice creams, explore their descriptions and even submit new ice creams to be added. Create an account to be able to leave reviews on ice creams and have your own profile to keep your ice cream submissions in order.
 
 ## Live Project
 
