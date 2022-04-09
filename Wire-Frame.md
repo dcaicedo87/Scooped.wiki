@@ -4,7 +4,7 @@
 ### Login Page (Latest Version)
 ![new_login](https://user-images.githubusercontent.com/13339377/162595030-a62a7bcf-d194-4736-ada0-ea5e3cae4cc8.JPG)
 
-Reasons for the change.
+We decided to go with a blurred out image of an ice cream shop to highlight our IceCream products. Originally we had reviews tied to the login page but with the current iteration, we have more of a cleaner look without too much clutter. Right below the login and demo button will have a link to users who want to sign up.
 
 ### Home Page (Old Version)
 ![main_page](https://user-images.githubusercontent.com/13339377/161318475-e1d13685-f6aa-48d0-b5ff-1ab2c3ad8b45.JPG)
@@ -12,7 +12,7 @@ Reasons for the change.
 ### Home Page (New Version)
 ![new_main_page](https://user-images.githubusercontent.com/13339377/162595106-768c7697-6d8d-4518-8f1a-b1605f3bf0d6.JPG)
 
-reasons
+We kept most of the same elements from the old to the new with respects to the positioning of the ice cream cards. The buttons where updated with proper styling and color scheme to fit our navigation bar logo. We also added the extra functionality buttons such as "Add iceCream" as well as an edit/delete on the ice cream products associated to the user.
 
 ### Ice Cream Page (Old Version)
 ![product_page](https://user-images.githubusercontent.com/13339377/161318510-e12b0c19-7aab-41a5-8bd2-6780d6646b63.JPG)
@@ -28,4 +28,4 @@ reasons
 ### Profile Page (New Version)
 ![new_profile_page](https://user-images.githubusercontent.com/13339377/162595196-f7816c22-016f-4070-b1c1-c21159b136e2.JPG)
 
-reasons
+The new version contains an updated navigation bar with extra links to access other areas of the application. We also currently removed the search bar and google maps functionality for the time being while they are being worked on to be implemented in this page. The comment section was as well updated to be contained within a container to allow the user to scroll through the different comments without having to scroll through the entire page.
