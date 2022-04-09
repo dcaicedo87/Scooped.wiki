@@ -1,5 +1,8 @@
-### Login Page
+### Login Page (Old Version)
 ![login_page](https://user-images.githubusercontent.com/13339377/161318445-197b7b2d-ae56-4fae-9724-2d878bc9da11.JPG)
+
+### Login Page (Latest Version)
+![new_login](https://user-images.githubusercontent.com/13339377/162595030-a62a7bcf-d194-4736-ada0-ea5e3cae4cc8.JPG)
 
 ### Main Page
 ![main_page](https://user-images.githubusercontent.com/13339377/161318475-e1d13685-f6aa-48d0-b5ff-1ab2c3ad8b45.JPG)
