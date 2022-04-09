@@ -6,8 +6,11 @@
 
 Reasons for the change.
 
-### Main Page
+### Home Page (Old Version)
 ![main_page](https://user-images.githubusercontent.com/13339377/161318475-e1d13685-f6aa-48d0-b5ff-1ab2c3ad8b45.JPG)
+
+### Home Page (New Version)
+![new_main_page](https://user-images.githubusercontent.com/13339377/162595106-768c7697-6d8d-4518-8f1a-b1605f3bf0d6.JPG)
 
 ### Ice Cream Page
 ![product_page](https://user-images.githubusercontent.com/13339377/161318510-e12b0c19-7aab-41a5-8bd2-6780d6646b63.JPG)
