@@ -22,6 +22,10 @@ reasons
 
 reasons
 
-### Profile Page
+### Profile Page (Old Version)
 ![profile_page](https://user-images.githubusercontent.com/13339377/161318545-1e0c1ad9-6337-4061-b169-4d4af71776aa.JPG)
 
+### Profile Page (New Version)
+![new_profile_page](https://user-images.githubusercontent.com/13339377/162595196-f7816c22-016f-4070-b1c1-c21159b136e2.JPG)
+
+reasons
