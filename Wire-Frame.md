@@ -28,6 +28,8 @@ The new version contains an updated navigation bar with extra links to access ot
 ### Profile Page (New Version)
 ![new_profile_page](https://user-images.githubusercontent.com/13339377/162595196-f7816c22-016f-4070-b1c1-c21159b136e2.JPG)
 
+We decided to change the orientation of the information being displayed on the profile page. Originally we had the idea to implement the reviews to be implemented on the left while the user information on the right. We changed it to column since it allowed the My Review feed to expand to fill the rest of the page making it look more robust. We also added the average rating on all the reviews the user has made so they can see how they rank on their overall expectations. 
+
 ### Extra pictures
 ![Shops_Page](https://user-images.githubusercontent.com/13339377/162595571-285744c7-97b9-4981-bb6b-faa6ba4a889b.JPG)
 ![user_sign_up](https://user-images.githubusercontent.com/13339377/162595627-b8cb48fb-afe3-4b72-88a7-b8a36a888e8b.JPG)
