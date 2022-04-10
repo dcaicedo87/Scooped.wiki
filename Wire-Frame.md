@@ -33,4 +33,6 @@ We decided to change the orientation of the information being displayed on the p
 ### Extra pictures
 ![Shops_Page](https://user-images.githubusercontent.com/13339377/162595571-285744c7-97b9-4981-bb6b-faa6ba4a889b.JPG)
 ![user_sign_up](https://user-images.githubusercontent.com/13339377/162595627-b8cb48fb-afe3-4b72-88a7-b8a36a888e8b.JPG)
+![adding_icecream](https://user-images.githubusercontent.com/13339377/162595703-fe8f48db-c4bb-45de-b8dd-8760a8377c9e.JPG)
+![add_review](https://user-images.githubusercontent.com/13339377/162595712-bca5dc71-6c55-40b1-8301-2f5e3b8fa205.JPG)
 
