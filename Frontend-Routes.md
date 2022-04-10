@@ -9,10 +9,7 @@
 - All users can see and click on login/signup button from this page
 
 **Navbar(header)**
-- A user can see the navigation bar to navigate to other pages
-- FOR ALL USERS: The navbar displays the logo with a link to homepage(`/`), and a searchbar.
 - FOR LOGGED-IN USERS: The navbar displays a nav link to profile-page(/:userId), logout button.
-- FOR NON-LOGGED-IN USERS: The navbar displays login & signup buttons 
 
 ## Signup Page
 `/signup`
