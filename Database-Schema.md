@@ -1,5 +1,3 @@
-
-
 As we worked on the project, the database schema was streamlined to fit the MVP requirements, and make it more efficient and simpler queries.  
 
 Final Database Schema:
