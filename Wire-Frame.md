@@ -20,15 +20,13 @@ We kept most of the same elements from the old to the new with respects to the p
 ### Ice Cream Page (New Version)
 ![new_product_page](https://user-images.githubusercontent.com/13339377/162595166-035e8026-4170-43a1-9858-4e50b6c47eed.JPG)
 
-reasons
+The new version contains an updated navigation bar with extra links to access other areas of the application. We also currently removed the search bar and google maps functionality for the time being while they are being worked on to be implemented in this page. The comment section was as well updated to be contained within a container to allow the user to scroll through the different comments without having to scroll through the entire page.
 
 ### Profile Page (Old Version)
 ![profile_page](https://user-images.githubusercontent.com/13339377/161318545-1e0c1ad9-6337-4061-b169-4d4af71776aa.JPG)
 
 ### Profile Page (New Version)
 ![new_profile_page](https://user-images.githubusercontent.com/13339377/162595196-f7816c22-016f-4070-b1c1-c21159b136e2.JPG)
-
-The new version contains an updated navigation bar with extra links to access other areas of the application. We also currently removed the search bar and google maps functionality for the time being while they are being worked on to be implemented in this page. The comment section was as well updated to be contained within a container to allow the user to scroll through the different comments without having to scroll through the entire page.
 
 ### Extra pictures
 ![Shops_Page](https://user-images.githubusercontent.com/13339377/162595571-285744c7-97b9-4981-bb6b-faa6ba4a889b.JPG)
