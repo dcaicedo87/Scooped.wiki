@@ -29,3 +29,8 @@ reasons
 ![new_profile_page](https://user-images.githubusercontent.com/13339377/162595196-f7816c22-016f-4070-b1c1-c21159b136e2.JPG)
 
 The new version contains an updated navigation bar with extra links to access other areas of the application. We also currently removed the search bar and google maps functionality for the time being while they are being worked on to be implemented in this page. The comment section was as well updated to be contained within a container to allow the user to scroll through the different comments without having to scroll through the entire page.
+
+### Extra pictures
+![Shops_Page](https://user-images.githubusercontent.com/13339377/162595571-285744c7-97b9-4981-bb6b-faa6ba4a889b.JPG)
+![user_sign_up](https://user-images.githubusercontent.com/13339377/162595627-b8cb48fb-afe3-4b72-88a7-b8a36a888e8b.JPG)
+
