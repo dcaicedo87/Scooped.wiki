@@ -5,8 +5,8 @@
 
 ## Shops Page
 `/shops`
-- This page displays the top rated shops in the user's area.
-- All users can see and click on login/signup button from this page
+- This page displays the top rated shops in the logged user's area.
+- Logged i users can see and click on login/signup button from this page
 
 **Navbar(header)**
 - FOR LOGGED-IN USERS: The navbar displays a nav link to profile-page(/:userId), logout button.
@@ -25,7 +25,7 @@
 
 - A logged-in user can see their/other user's account information (in profile header) and their review feed (in profile body)
 - The edit button (to edit their account info) will be displayed if the user is on their own profile page
-- List of friends is displayed
+- List of friends is displayed (Work in Progress)
 
 
 ## Account Setting Page
