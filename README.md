@@ -29,6 +29,7 @@ Once an IceCream has been created successfully, other users can access that part
 
 ### Review Feed
 ![Review Feed](https://user-images.githubusercontent.com/13339377/168336336-c48b3d12-f0ce-439a-bfee-4fd0de99d72f.JPG)
+Users can access their Review Feed by clicking on the "My Profile" button located on the navigation bar once signed in. The Review Feed will display all of the users reviews as well as their associated comments/ratings. Clicking on the comment's picture will redirect the user to the IceCream page to view all other reviews to that particular IceCream. Users can also delete their reviews from the feed by clicking on the "Delete" button should they no longer wish to have them.
 
 ### Profile
 ![Profile Edit](https://user-images.githubusercontent.com/13339377/168336335-a429d053-91f0-49d8-a5bb-a67d444e9c6c.JPG)
