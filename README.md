@@ -18,6 +18,9 @@ Scooped is a clone of [Untappd](https://untappd.com/home) where users can view a
 - Docker
 - Deployed with [Heroku](https://www.heroku.com/)
 
+## Features
+### IceCream 
+
 ## Getting Started
 
 1. Clone this repository
