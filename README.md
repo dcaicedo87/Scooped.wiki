@@ -24,7 +24,7 @@
 Users can begin creating IceCream pages with their reviews for others to see once signed in. They can add an IceCream by clicking on the "Add iceCream" button to bring up a modal where they will fill in all the required information. Once created, the user can view their page on the home screen.
 
 ### Reviews
-Once an IceCream has been created successfully, other users can access a that particular IceCream
+Once an IceCream has been created successfully, other users can access a that particular IceCream by clicking on the IceCream from the main page. When the user is inside the IceCream page, they can add a review by clicking the "Add review" button where a modal will pop up requesting a review message as well as a rating. What makes this page unique is that all the reviews from all the users will be accounted for giving the IceCream an average rating.
 ![IceCream Review](https://user-images.githubusercontent.com/13339377/168336339-129693fc-4861-4e8f-a54f-3491251ecfee.JPG)
 
 ## Getting Started
