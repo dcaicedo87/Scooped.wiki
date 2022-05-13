@@ -34,7 +34,7 @@ Users can access their Review Feed by clicking on the "My Profile" button locate
 ### Profile
 ![Profile Edit](https://user-images.githubusercontent.com/13339377/168336335-a429d053-91f0-49d8-a5bb-a67d444e9c6c.JPG)
 Users can access their profile information by clicking on the "My Profile" button on the navigation bar once signed in.
-At the top of the page will display the users information with their associated Username and Email. Users can change their information by clicking on the "Edit" button located below the user's email which will bring up a page to modify their information.
+At the top of the page will display the users information with their associated Username and Email. Users can change their information by clicking on the "Edit" button located below the user's email which will bring up a page to modify their data.
 
 ## Getting Started
 
