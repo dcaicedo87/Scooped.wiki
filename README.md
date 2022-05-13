@@ -25,8 +25,13 @@ Users can begin creating IceCream pages with their reviews for others to see onc
 
 ### Reviews
 ![IceCream Review](https://user-images.githubusercontent.com/13339377/168336339-129693fc-4861-4e8f-a54f-3491251ecfee.JPG)
-Once an IceCream has been created successfully, other users can access a that particular IceCream by clicking on the IceCream from the main page. When the user is inside the IceCream page, they can add a review by clicking the "Add review" button where a modal will pop up requesting a review message as well as a rating. What makes this page unique is that all the reviews from all the users will be accounted for giving the IceCream an average rating.
+Once an IceCream has been created successfully, other users can access that particular IceCream by clicking on that IceCream from the main page. When the user is inside the IceCream page of their choice, they can add a review by clicking the "Add review" button where a modal will pop up requesting a review message as well as a rating. What makes this page unique is that all the reviews from all the users will be accounted for giving the IceCream an average rating.
 
+### Review Feed
+![Review Feed](https://user-images.githubusercontent.com/13339377/168336336-c48b3d12-f0ce-439a-bfee-4fd0de99d72f.JPG)
+
+### Profile
+![Profile Edit](https://user-images.githubusercontent.com/13339377/168336335-a429d053-91f0-49d8-a5bb-a67d444e9c6c.JPG)
 
 ## Getting Started
 
