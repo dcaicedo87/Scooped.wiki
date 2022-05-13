@@ -20,6 +20,8 @@
 
 ## Features
 ### IceCream 
+![IceCream Create](https://user-images.githubusercontent.com/13339377/168336338-cfecc24d-8fa6-49e6-97f8-2760fc495d65.JPG)
+Users can begin creating IceCream pages with their reviews for others to see once signed in. They can add an IceCream by clicking on the "Add iceCream" button to bring up a modal where they will fill in all the required information. Once created, the user can view their page on the home screen.
 
 ## Getting Started
 
